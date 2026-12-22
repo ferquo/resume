@@ -259,6 +259,9 @@ function measure() {
         colLeft: probe.offsetLeft,
         charW: 9,
     };
+    // On small screens the portrait takes whatever height the text leaves
+    const room = size.h - (copy.offsetTop + copy.offsetHeight) - 6;
+    hero.style.setProperty('--photo-room', `${Math.max(room, 120)}px`);
     clearLinesBehindCopy();
     drawGlyphPhoto();
     wake();
@@ -411,7 +414,11 @@ addEventListener('scroll', onScroll, { passive: true });
 let resizeTimer;
 addEventListener('resize', () => {
     clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(() => { measure(); onScroll(); }, 120);
+    resizeTimer = setTimeout(() => {
+        // Phone browsers also fire this when the address bar slides away
+        if (hero.clientWidth !== size.w || hero.clientHeight !== size.h) measure();
+        onScroll();
+    }, 120);
 });
 
 /* ---------- Start: the page opens as source, then renders ---------- */

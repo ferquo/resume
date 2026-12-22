@@ -845,7 +845,7 @@ section {
     .copy {
         left: var(--edge);
         right: var(--edge);
-        top: calc(var(--tabs-h) + 2.5rem);
+        top: calc(var(--tabs-h) + clamp(1.25rem, 4.5vh, 2.5rem));
         bottom: auto;
     }
 
@@ -854,13 +854,24 @@ section {
     }
 
     .role:not(.role-craft) {
-        margin-top: 1.1rem;
+        margin-top: 1rem;
     }
 
+    .role-craft {
+        font-size: min(1rem, 4.6vw);
+    }
+
+    .tagline {
+        margin-top: 0.5rem;
+        line-height: 1.5;
+    }
+
+    /* --photo-room is the height left under the text, measured in script.js */
     .photo {
+        --photo-w: min(108vw, var(--photo-room, 40vh));
         right: 50%;
-        margin-right: max(-54vw, -27vh);
-        width: min(108vw, 54vh);
+        margin-right: calc(var(--photo-w) / -2);
+        width: var(--photo-w);
     }
 
     /* No margin for the name's quotes to hang in */
