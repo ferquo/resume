@@ -4,250 +4,292 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ferenc Pato - Senior Software Engineer | Full Stack Developer</title>
-
-    <!-- SEO Meta Tags -->
+    <title>Ferenc Pato | Team Leader &amp; Hands-on Senior Product Engineer</title>
     <meta name="description"
-        content="Senior Software Engineer specializing in .NET, Angular, and React development. Experienced in building scalable solutions with modern technologies.">
+        content="Team leader and hands-on senior product engineer in Oradea, Romania. Leading AI transformation and shipping .NET, Angular and Azure products at Visma.">
+    <!-- Google ignores this tag; a few smaller search engines may still read it -->
     <meta name="keywords"
-        content="Ferenc Pato, Software Engineer, Full Stack Developer, .NET Developer, Angular Developer, React Developer, Software Architecture">
+        content="Ferenc Pato, team leader, senior product engineer, hands-on team lead, software team lead, AI transformation, AI-assisted software development, engineering team lead, .NET team lead, C#, ASP.NET Core, Angular, React, Azure, full stack, software architecture, Oradea, Romania">
     <meta name="author" content="Ferenc Pato">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
 
-    <!-- Open Graph / Facebook / LinkedIn -->
-    <meta property="og:type" content="website">
+    <!-- Open Graph: LinkedIn, Facebook. Image URLs must be absolute. When the image changes,
+         give the file a new name, because both sites cache it by URL. -->
+    <meta property="og:type" content="profile">
+    <meta property="profile:first_name" content="Ferenc">
+    <meta property="profile:last_name" content="Pato">
+    <meta property="og:site_name" content="Ferenc Pato">
+    <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://ferencpato.com/">
-    <meta property="og:title" content="Ferenc Pato - Senior Software Engineer">
+    <meta property="og:title" content="Ferenc Pato | Team Leader &amp; Hands-on Senior Product Engineer">
     <meta property="og:description"
-        content="Senior Software Engineer specializing in .NET, Angular, and React development. Building scalable & impactful solutions.">
-    <meta property="og:image" content="images/editorial-preview.png">
-    <meta property="og:image:width" content="1024">
-    <meta property="og:image:height" content="1024">
+        content="Team leader and hands-on senior product engineer at Visma, leading the AI transformation of a development team and shipping products with .NET, Angular and Azure. Still in love with the product.">
+    <meta property="og:image" content="https://ferencpato.com/images/share-team-leader.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ferenc Pato, Team Leader and hands-on senior product engineer, with part of the portrait revealed as source code">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://ferencpato.com/">
-    <meta property="twitter:title" content="Ferenc Pato - Senior Software Engineer">
-    <meta property="twitter:description"
-        content="Senior Software Engineer specializing in .NET, Angular, and React development. Building scalable & impactful solutions.">
-    <meta property="twitter:image" content="images/editorial-preview.png">
+    <!-- X / Twitter: title, description and image fall back to Open Graph -->
+    <meta name="twitter:card" content="summary_large_image">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://ferencpato.com/",
+      "dateModified": "2026-12-22",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://ferencpato.com/#person",
+        "name": "Ferenc Pato",
+        "url": "https://ferencpato.com/",
+        "image": "https://ferencpato.com/images/portrait2.png",
+        "jobTitle": "Team Leader",
+        "description": "Software team leader and hands-on senior product engineer, leading AI transformation and shipping products with .NET, C#, Angular, React and Azure.",
+        "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oradea",
+        "addressCountry": "RO"
+      },
+      "worksFor": {
+          "@type": "Organization",
+          "name": "Visma",
+          "url": "https://www.visma.com/"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Oradea"
+        },
+        "knowsLanguage": [
+          "ro",
+          "hu",
+          "en"
+        ],
+        "knowsAbout": [
+          "Software team leadership",
+          "AI transformation",
+          "AI-assisted software development",
+          "Software architecture",
+          "Product development",
+          ".NET",
+          "ASP.NET Core",
+          "C#",
+          "Angular",
+          "React",
+          "TypeScript",
+          "Microsoft Azure"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/patoferenc/"
+        ]
+      }
+    }
+    </script>
+
+    <meta name="theme-color" content="#1a2030">
     <link rel="icon" type="image/png" href="images/favico.png">
-    <link rel="stylesheet" href="css/styles.css">
-    <!-- Editorial Fonts: Playfair Display (Headers), Inter (Body), Cinzel (Accents/Dates) -->
+    <link rel="canonical" href="https://ferencpato.com/">
+    <script>document.documentElement.classList.add('js')</script>
+    <!-- Recursive: one family with a monospaced (code) and a proportional (reading) cut -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,MONO@-15..0,300..900,0..1&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="canonical" href="https://ferencpato.com/">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-    <div class="paper-texture"></div>
+    <nav class="tabs" aria-label="Sections">
+        <a class="tab tab-home" href="#top">Ferenc Pato</a>
+        <a class="tab" href="#about">About</a>
+        <a class="tab" href="#toolbox">Toolbox</a>
+        <a class="tab" href="#experience">Experience</a>
+        <a class="tab" href="#personal">Life &amp; Culture</a>
+        <a class="tab" href="#contact">Contact</a>
+    </nav>
 
-    <!-- Magazine Masthead -->
-    <header class="masthead fade-in">
-        <div class="masthead-top">
-            <span class="issue-date">Est. 2012</span>
-            <span class="issue-number">Vol. XII</span>
-            <span class="issue-price">Senior Engineer Edition</span>
+    <!-- Hero: the rendered page. script.js adds the code sheet behind it and the
+         "source" layer that the cursor reveals. -->
+    <header class="hero">
+        <img class="photo" src="images/portrait2.png" width="929" height="929" alt="Portrait of Ferenc Pato, software team leader">
+        <div class="copy">
+            <h1 class="name"><span>Ferenc </span><span>Pato</span></h1>
+            <p class="role"><span>Team Leader</span></p>
+            <p class="role role-craft"><span>Hands-on Senior Product Engineer</span></p>
+            <p class="tagline">Transforming complex requirements into scalable solutions.</p>
         </div>
-        <div class="masthead-title">
-            <h1>Ferenc Pato</h1>
-        </div>
-        <div class="masthead-divider">
-            <div class="separator-line"></div>
-            <span class="masthead-subtitle">Senior Software Engineer</span>
-            <div class="separator-line"></div>
-        </div>
+        <div class="status" aria-hidden="true"><span class="status-pos">Ln 1, Col 1</span></div>
     </header>
 
-    <main class="editorial-container">
-        <!-- Lead Story (About & Hero Image) -->
-        <article class="lead-story fade-in">
-            <div class="lead-image-container">
-                <img src="images/portrait2.png" alt="Ferenc Pato Portrait" class="lead-image">
-                <div class="image-caption">Snapshot: Transforming complex requirements into scalable solutions.</div>
-            </div>
-            <div class="lead-content">
-                <h2 class="headline-large">AI-Forward, Product-Driven Engineering</h2>
-                <div class="article-meta">
-                    <span class="author">By AI Narrator</span>
-                    <span class="read-time">2 min read</span>
-                </div>
-                <div class="drop-cap-text">
-                    <p>I am a Senior Software Developer with extensive experience in .NET, ASP.NET, Angular, and React.
-                        Passionate about software architecture and best coding practices, I enjoy building scalable,
+    <main>
+        <section class="about" id="about">
+            <div class="wrap">
+                <h2>AI-Forward, Product-Driven Engineering</h2>
+                <div class="prose">
+                    <p>I am a hands-on software Team Leader based in Oradea, Romania, who is still in love with the
+                        product and still likes shipping it. I have extensive experience in .NET, ASP.NET, Angular,
+                        and React.</p>
+                    <p>Passionate about software architecture and best engineering practices, I enjoy building scalable,
                         high-performance applications that deliver real value to users.</p>
-                    <p>Currently at Visma, I focus on both frontend and backend development, contributing to
-                        well-structured and maintainable solutions. I am highly product-driven and thrive in
+                    <p>Currently at Visma, I lead my team and its AI transformation while working on both frontend and
+                        backend, contributing to well-structured and maintainable solutions. I am highly product-driven and thrive in
                         collaborative environments.</p>
                 </div>
             </div>
-        </article>
+        </section>
 
-        <div class="editorial-line-break">***</div>
-
-        <div class="editorial-grid">
-            <!-- Left Column: Skills as "The Toolbox" -->
-            <aside class="sidebar-left fade-in">
-                <div class="sidebar-header">
-                    <h3>The Toolbox</h3>
-                    <div class="mini-separator"></div>
-                </div>
-
-                <div class="skill-group">
-                    <h4>Backend Engine</h4>
-                    <ul>
-                        <li>ASP.NET Core / C#</li>
-                        <li>SQL / Entity Framework</li>
-                        <li>Cosmos DB / Mongo / Neo4J</li>
-                        <li>Azure Cloud Services</li>
-                        <li>Docker</li>
-                    </ul>
-                </div>
-
-                <div class="skill-group">
-                    <h4>Frontend Interface</h4>
-                    <ul>
-                        <li>Angular / NgRx</li>
-                        <li>React / MobX</li>
-                        <li>TypeScript</li>
-                        <li>Jest / Mocha</li>
-                        <li>MaterialUI / Bootstrap</li>
-                    </ul>
-                </div>
-
-                <div class="skill-group">
-                    <h4>Soft Skills</h4>
-                    <ul>
-                        <li>Product Thinking</li>
-                        <li>Ownership</li>
-                        <li>Problem-Solving</li>
-                        <li>Adaptability</li>
-                        <li>Prioritization</li>
-                    </ul>
-                </div>
-
-                <div class="ad-space">
-                    <div class="ad-content">
-                        <span>Advertisement</span>
-                        <p>Your Next Senior Engineer could be right here.</p>
-                        <a href="#contact" class="ad-link">Inquire Now</a>
+        <section class="toolbox" id="toolbox">
+            <div class="wrap">
+                <h2>The Toolbox</h2>
+                <div class="tools">
+                    <div class="tool tool-backend">
+                        <h3>Backend Engine</h3>
+                        <ul>
+                            <li>ASP.NET Core / C#</li>
+                            <li>SQL / Entity Framework</li>
+                            <li>Cosmos DB / Mongo / Neo4J</li>
+                            <li>Azure Cloud Services</li>
+                            <li>Docker</li>
+                        </ul>
+                    </div>
+                    <div class="tool tool-frontend">
+                        <h3>Frontend Interface</h3>
+                        <ul>
+                            <li>Angular / NgRx</li>
+                            <li>React / MobX</li>
+                            <li>TypeScript</li>
+                            <li>Jest / Mocha</li>
+                            <li>MaterialUI / Bootstrap</li>
+                        </ul>
+                    </div>
+                    <div class="tool tool-soft">
+                        <h3>Soft Skills</h3>
+                        <ul>
+                            <li>Product Thinking</li>
+                            <li>Ownership</li>
+                            <li>Problem-Solving</li>
+                            <li>Adaptability</li>
+                            <li>Prioritization</li>
+                        </ul>
                     </div>
                 </div>
-            </aside>
+            </div>
+        </section>
 
-            <!-- Center/Right Column: Experience as "Chronicles" -->
-            <section class="main-content fade-in" id="experience">
-                <div class="section-header-editorial">
-                    <h2>Career Chronicles</h2>
-                    <span class="section-subtitle">A Decade of Development</span>
+        <section class="experience" id="experience">
+            <div class="wrap experience-grid">
+                <div class="experience-head">
+                    <h2>Experience</h2>
+                    <p>A Decade of Development</p>
                 </div>
-
-                <article class="job-entry featured">
-                    <span class="job-year">2023 &mdash; Present</span>
-                    <h3>Senior Software Engineer</h3>
-                    <div class="company-tag">Visma</div>
-                    <p>Working on mission-critical applications using .NET Core, Angular, and Azure cloud services.
-                        Implementing clean architecture principles and contributing to the development of scalable
-                        solutions. Focusing on cost optimization and automated deployment processes.</p>
-                </article>
-
-                <article class="job-entry">
-                    <span class="job-year">2020 &mdash; 2023</span>
-                    <h3>Fullstack Software Engineer</h3>
-                    <div class="company-tag">Dirico & Staffbase</div>
-                    <p>Led development of web services and applications using modern technologies. Developed web
-                        services using .NET Framework, .NET Core, and Azure. Built modern web applications using React,
-                        TypeScript, and MobX.</p>
-                </article>
-
-                <article class="job-entry">
-                    <span class="job-year">2015 &mdash; 2020</span>
-                    <h3>Software Developer</h3>
-                    <div class="company-tag">Nordlogic</div>
-                    <p>Full-stack development focusing on web applications and microservices. Developed web applications
-                        using .NET Framework, Node.js, and Angular. Implemented ORM solutions using Entity Framework.
-                    </p>
-                </article>
-
-                <div class="job-entry-group">
-                    <article class="job-entry small">
-                        <span class="job-year">2014 &mdash; 2015</span>
-                        <div class="company-tag">Trencadis</div>
-                        <h4>Software Developer</h4>
-                        <p>Specialized in developing applications for the public sector, focusing on SOLID principles.
-                        </p>
+                <div class="log">
+                    <div class="log-fill"></div>
+                    <article class="job job-current">
+                        <p class="job-year">2023 &mdash; Present</p>
+                        <h3>Visma</h3>
+                        <div class="roles">
+                            <div class="role-step">
+                                <h4>Team Leader</h4>
+                                <p class="role-dates">June 2026 &mdash; Present <span class="promoted">+ Promoted</span></p>
+                                <p>Leading a development team without stepping away from building and shipping, and still
+                                    in love with the product. Responsible for leading the AI transformation of our
+                                    development team, moving the coding to AI agents and our attention to what
+                                    users need.</p>
+                            </div>
+                            <div class="role-step">
+                                <h4>Senior Software Engineer</h4>
+                                <p class="role-dates">2023 &mdash; June 2026</p>
+                                <p>Worked on mission-critical applications using .NET Core, Angular, and Azure cloud
+                                    services. Implemented clean architecture principles and contributed to the
+                                    development of scalable solutions. Focused on cost optimization and automated
+                                    deployment processes.</p>
+                            </div>
+                        </div>
                     </article>
-                    <article class="job-entry small">
-                        <span class="job-year">2012 &mdash; 2014</span>
-                        <div class="company-tag">Cylex</div>
-                        <h4>Software Developer</h4>
+                    <article class="job">
+                        <p class="job-year">2020 &mdash; 2023</p>
+                        <h3>Fullstack Software Engineer</h3>
+                        <p class="job-company">Dirico &amp; Staffbase</p>
+                        <p>Led development of web services and applications using modern technologies. Developed web
+                            services using .NET Framework, .NET Core, and Azure. Built modern web applications using React,
+                            TypeScript, and MobX.</p>
+                    </article>
+                    <article class="job">
+                        <p class="job-year">2015 &mdash; 2020</p>
+                        <h3>Software Developer</h3>
+                        <p class="job-company">Nordlogic</p>
+                        <p>Full-stack development focusing on web applications and microservices. Developed web applications
+                            using .NET Framework, Node.js, and Angular. Implemented ORM solutions using Entity Framework.</p>
+                    </article>
+                    <article class="job">
+                        <p class="job-year">2014 &mdash; 2015</p>
+                        <h3>Software Developer</h3>
+                        <p class="job-company">Trencadis</p>
+                        <p>Specialized in developing applications for the public sector, focusing on SOLID principles.</p>
+                    </article>
+                    <article class="job">
+                        <p class="job-year">2012 &mdash; 2014</p>
+                        <h3>Software Developer</h3>
+                        <p class="job-company">Cylex</p>
                         <p>Developed and maintained company web applications using ASP.NET Web Forms and Oracle
                             databases.</p>
                     </article>
                 </div>
-            </section>
-        </div>
+            </div>
+        </section>
 
-        <div class="editorial-line-break">***</div>
+        <aside class="ad">
+            <div class="wrap">
+                <p class="ad-line">Your Next Team Leader could be right here.</p>
+                <a class="button" href="#contact">Inquire Now</a>
+            </div>
+        </aside>
 
-
+        <section class="life" id="personal">
+            <div class="wrap">
+                <h2>Life &amp; Culture</h2>
+                <div class="life-row">
+                    <h3>Languages</h3>
+                    <dl>
+                        <div><dt>Romanian</dt><dd>Native</dd></div>
+                        <div><dt>Hungarian</dt><dd>Native</dd></div>
+                        <div><dt>English</dt><dd>Professional</dd></div>
+                    </dl>
+                </div>
+                <div class="life-row">
+                    <h3>Education</h3>
+                    <dl>
+                        <div><dt>Master's Degree</dt><dd class="strong">Distributed Systems in Internet</dd><dd>Univ. of Oradea, 2015</dd></div>
+                        <div><dt>Bachelor's Degree</dt><dd class="strong">Computer Science</dd><dd>Univ. of Oradea, 2013</dd></div>
+                    </dl>
+                </div>
+                <div class="life-row">
+                    <h3>Interests</h3>
+                    <dl>
+                        <div><dt>Digital Photography</dt><dd>Capturing moments &amp; light</dd></div>
+                        <div><dt>Reading</dt><dd>Psychology &amp; Tech Literature</dd></div>
+                        <div><dt>Gaming</dt><dd>Interactive Storytelling</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Life & Culture Section (Full Width) -->
-    <section class="lifestyle-section fade-in" id="personal">
-        <div class="editorial-container">
-            <h2 class="lifestyle-title">Life & Culture</h2>
-            <div class="lifestyle-grid">
-                <div class="lifestyle-card">
-                    <h3><i class="fa-solid fa-language"></i> Languages</h3>
-                    <ul>
-                        <li><strong>Romanian</strong> &nbsp;<span class="text-muted">Native</span></li>
-                        <li><strong>Hungarian</strong> &nbsp;<span class="text-muted">Native</span></li>
-                        <li><strong>English</strong> &nbsp;<span class="text-muted">Professional</span></li>
-                    </ul>
-                </div>
-                <div class="lifestyle-card">
-                    <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
-                    <p><strong>Master's Degree</strong><br>Distributed Systems in Internet<br><span
-                            class="text-muted">Univ. of Oradea, 2015</span></p>
-                    <p><strong>Bachelor's Degree</strong><br>Computer Science<br><span class="text-muted">Univ. of
-                            Oradea, 2013</span></p>
-                </div>
-                <div class="lifestyle-card">
-                    <h3><i class="fa-solid fa-camera-retro"></i> Interests</h3>
-                    <p><strong>Digital Photography</strong><br><span class="text-muted">Capturing moments & light</span>
-                    </p>
-                    <p><strong>Reading</strong><br><span class="text-muted">Psychology & Tech Literature</span></p>
-                    <p><strong>Gaming</strong><br><span class="text-muted">Interactive Storytelling</span></p>
-                </div>
+    <footer class="contact" id="contact">
+        <div class="wrap">
+            <p class="contact-ask">Interested in collaboration?</p>
+            <div class="contact-links">
+                <a class="button" href="mailto:ferquo07@gmail.com">Email</a>
+                <a class="button button-quiet" href="https://www.linkedin.com/in/patoferenc/" target="_blank" rel="noopener">LinkedIn</a>
             </div>
-        </div>
-    </section>
-
-    <!-- Footer / Colophon -->
-    <footer class="colophon" id="contact">
-        <div class="colophon-content">
-            <div class="colophon-brand">Ferenc Pato</div>
-            <div class="colophon-contact">
-                <p>Interested in collaboration?</p>
-                <div class="contact-links-editorial">
-                    <a href="https://www.linkedin.com/in/patoferenc/" target="_blank">LinkedIn</a>
-                    <span class="divider">|</span>
-                    <a href="mailto:ferquo07@gmail.com">Email</a>
-                </div>
-            </div>
-            <div class="colophon-fineprint">
-                <p>&copy; 2025 Ferenc Pato. Crafted with AI.</p>
+            <div class="fineprint">
+                <p>Ferenc Pato, Oradea, Romania</p>
+                <p>&copy; 2026 Ferenc Pato. Crafted with AI.</p>
             </div>
         </div>
     </footer>
-
-    <!-- GSAP core -->
 
     <script type="module" src="js/script.js"></script>
 </body>
